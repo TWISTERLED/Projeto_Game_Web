@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Personalidade</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #000300, #0044ff);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 50px auto;
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 100px #fbff00;
+        }
+
+        .question-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        h1 {
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+
+        p {
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="text-center my-4">
+        <h1>Quiz/Descubra sua personalidade</h1>
+        <p>Veja em qual perfil suas respostas se encaixam</p>
+    </header>
+    <main>
+        <form id="quizForm" class="container">
+            <section class="mb-4">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="img/questao1.png" alt="Imagem 1" class="question-img">
+                    <label><strong>1) Como você reage a um desafio?</strong></label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q1" value="2" id="q1a">
+                    <label class="form-check-label" for="q1a">Analiso tudo antes</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q1" value="1" id="q1b">
+                    <label class="form-check-label" for="q1b">Vou sem pensar muito</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q1" value="0" id="q1c">
+                    <label class="form-check-label" for="q1c">Peço ajuda</label>
+                </div>
+            </section>
+
+            <section class="mb-4">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="img/questao2.png" alt="Imagem 2" class="question-img">
+                    <label><strong>2) Quais valores você mais valoriza? (Escolha até 2)</strong></label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q2" value="2" id="q2a">
+                    <label class="form-check-label" for="q2a">Lealdade</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q2" value="3" id="q2b">
+                    <label class="form-check-label" for="q2b">Criatividade</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q2" value="1" id="q2c">
+                    <label class="form-check-label" for="q2c">Liberdade</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q2" value="4" id="q2d">
+                    <label class="form-check-label" for="q2d">Poder</label>
+                </div>
+            </section>
+
+            <section class="mb-4">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="img/questao3.png" alt="Imagem 3" class="question-img">
+                    <label><strong>3) Seu tipo de ambiente perfeito?</strong></label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q3" value="2" id="q3a">
+                    <label class="form-check-label" for="q3a">Calmo e organizado</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q3" value="1" id="q3b">
+                    <label class="form-check-label" for="q3b">Cheio de movimento</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q3" value="3" id="q3c">
+                    <label class="form-check-label" for="q3c">Lugar novo todo dia</label>
+                </div>
+            </section>
+
+            <section class="mb-4">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="img/questao4.png" alt="Imagem 4" class="question-img">
+                    <label><strong>4) Qual destas qualidades você busca em si mesmo? (Escolha até 2)</strong></label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q4" value="2" id="q4a">
+                    <label class="form-check-label" for="q4a">Justo</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q4" value="3" id="q4b">
+                    <label class="form-check-label" for="q4b">Inspirador</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q4" value="1" id="q4c">
+                    <label class="form-check-label" for="q4c">Descontraído</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="q4" value="4" id="q4d">
+                    <label class="form-check-label" for="q4d">Autoritário</label>
+                </div>
+            </section>
+
+            <section class="mb-4">
+                <div class="d-flex align-items-center mb-2">
+                    <img src="img/questao5.png" alt="Imagem 5" class="question-img">
+                    <label><strong>5) De quem você seria amigo?</strong></label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q5" value="2" id="q5a">
+                    <label class="form-check-label" for="q5a">O nerd inteligente</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q5" value="1" id="q5b">
+                    <label class="form-check-label" for="q5b">O engraçado</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="q5" value="3" id="q5c">
+                    <label class="form-check-label" for="q5c">O aventureiro</label>
+                </div>
+            </section>
+
+            <button type="button" class="btn btn-warning w-100" onclick="calcularResultado()">Ver Resultado</button>
+        </form>
+
+        <section class="container mt-4" id="resultado" style="display:none;">
+            <h3>Seu Resultado Final:</h3>
+            <p id="perfilUsuario"></p>
+            <table class="table table-bordered mt-3">
+                <thead>
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Perfil</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>0 - 6</td>
+                        <td>Perfil Inteligente</td>
+                    </tr>
+                    <tr>
+                        <td>7 - 10</td>
+                        <td>Perfil Criativo</td>
+                    </tr>
+                    <tr>
+                        <td>11 - 14</td>
+                        <td>Perfil Aventureiro</td>
+                    </tr>
+                    <tr>
+                        <td>15+</td>
+                        <td>Perfil Lider</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="text-center my-4">
+        <p>Quiz Projeto_Game_Web</p>
+    </footer>
+
+    <script>
+        function calcularResultado() {
+            const form = document.getElementById('quizForm');
+            let pontuacao = 0;
+
+            const radios = ['q1', 'q3', 'q5'];
+            for (let r of radios) {
+                if (!form[r].value) {
+                    alert('Por favor, responda todas as perguntas obrigatórias.');
+                    return;
+                }
+            }
+
+            for (let r of radios) {
+                pontuacao += parseInt(form[r].value);
+            }
+
+            const q2Selecionados = [...form.q2].filter(ch => ch.checked);
+            if (q2Selecionados.length > 2) {
+                alert('Escolha no máximo 2 valores para a pergunta 2.');
+                return;
+            }
+            pontuacao += q2Selecionados.reduce((acc, cur) => acc + parseInt(cur.value), 0);
+
+            const q4Selecionados = [...form.q4].filter(ch => ch.checked);
+            if (q4Selecionados.length > 2) {
+                alert('Escolha no máximo 2 qualidades para a pergunta 4.');
+                return;
+            }
+            pontuacao += q4Selecionados.reduce((acc, cur) => acc + parseInt(cur.value), 0);
+
+            let perfil = '';
+            if (pontuacao <= 6) perfil = 'Perfil Inteligente';
+            else if (pontuacao <= 10) perfil = 'Perfil Criativo';
+            else if (pontuacao <= 14) perfil = 'Perfil Aventureiro';
+            else perfil = 'Perfil Lider';
+
+            document.getElementById('perfilUsuario').innerText = `Sua pontuação: ${pontuacao} - ${perfil}`;
+            document.getElementById('resultado').style.display = 'block';
+            window.scrollTo({ top: document.getElementById('resultado').offsetTop, behavior: 'smooth' });
+
+            const avisoAntigo = document.getElementById("avisoObrigado");
+            if (avisoAntigo) avisoAntigo.remove();
+
+            const aviso = document.createElement("p");
+            aviso.id = "avisoObrigado";
+            aviso.className = "text-center mt-3 fw-bold text-success";
+            aviso.innerText = "Obrigado por jogar!";
+            resultado.appendChild(aviso);
+        }
+    </script>
+</body>
+
+</html>
